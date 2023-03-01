@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mahjong 4 Friends</string>
+    <string name="title_activity_main">Mahjong 4 Friends</string>
+    <string name="package_name">com.mahjong4friends.twa</string>
+    <string name="custom_url_scheme">com.mahjong4friends.twa</string>
+    <string name="admob_app_id">ca-app-pub-8612551580236582~5140100288</string>
+</resources>

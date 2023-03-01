@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1098861638485",
+    "project_id": "mahjong-4-friends",
+    "storage_bucket": "mahjong-4-friends.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098861638485:android:1ce2b6a891c3c0cfe075dc",
+        "android_client_info": {
+          "package_name": "com.mahjong4friends.twa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1098861638485-5p49vqoupaummlk2beglassni937qjpn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIogpqobiv0riEJABEhf_iz4Hr7--8JOA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1098861638485-5p49vqoupaummlk2beglassni937qjpn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

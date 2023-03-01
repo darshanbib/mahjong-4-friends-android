@@ -1,0 +1,13 @@
+{
+	"appId": "com.mahjong4friends.twa",
+	"appName": "Mahjong 4 Friends",
+	"bundledWebRuntime": false,
+	"npmClient": "npm",
+	"webDir": "capacitorDist",
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 2000
+		}
+	},
+	"cordova": {}
+}
