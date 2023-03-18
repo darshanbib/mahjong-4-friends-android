@@ -19,4 +19,5 @@ ext {
     androidxFragmentVersion = '1.4.1'
     coreSplashScreenVersion = '1.0.0-rc01'
     androidxWebkitVersion = '1.4.0'
+    rgcfaIncludeGoogle = true
 }
