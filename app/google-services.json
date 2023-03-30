@@ -14,7 +14,15 @@
       },
       "oauth_client": [
         {
-          "client_id": "1098861638485-5p49vqoupaummlk2beglassni937qjpn.apps.googleusercontent.com",
+          "client_id": "1098861638485-cil48lnkfnvoon0mogkg1b7eqcjgok8e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mahjong4friends.twa",
+            "certificate_hash": "ba618935ce8178f44c8afec63acc06baebf46bf9"
+          }
+        },
+        {
+          "client_id": "1098861638485-njdk5vs72rhfu3qdvod0c50snnj8l1tl.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
@@ -29,10 +37,19 @@
             {
               "client_id": "1098861638485-5p49vqoupaummlk2beglassni937qjpn.apps.googleusercontent.com",
               "client_type": 3
+            },
+            {
+              "client_id": "1098861638485-b12qb67b61uc9cjnqrcah1qtv65qlpsg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mahjong4friends.twa",
+                "app_store_id": "1552704332"
+              }
             }
           ]
         }
-      }
+      },
+      "admob_app_id": "ca-app-pub-8612551580236582~5140100288"
     }
   ],
   "configuration_version": "1"
