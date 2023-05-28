@@ -52,7 +52,8 @@
 
                 <data
                     android:scheme="https"
-                    android:host="mahjong4friends.com" />
+                    android:host="mahjong4friends.com"
+                    android:pathPrefix="/" />
             </intent-filter>
 
         </activity>
