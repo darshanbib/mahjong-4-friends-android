@@ -16,5 +16,14 @@
 			]
 		}
 	},
+	"server": {
+		"androidScheme": "http"
+	},
+	"android": {
+		"webContentsDebuggingEnabled": true
+	},
+	"ios": {
+		"webContentsDebuggingEnabled": true
+	},
 	"cordova": {}
 }
