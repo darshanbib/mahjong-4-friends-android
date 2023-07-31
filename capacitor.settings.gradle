@@ -23,6 +23,9 @@ project(':capacitor-filesystem').projectDir = new File('../node_modules/@capacit
 include ':capawesome-capacitor-app-update'
 project(':capawesome-capacitor-app-update').projectDir = new File('../node_modules/@capawesome/capacitor-app-update/android')
 
+include ':capacitor-rate-app'
+project(':capacitor-rate-app').projectDir = new File('../node_modules/capacitor-rate-app/android')
+
 include ':capacitor-zoom-android'
 project(':capacitor-zoom-android').projectDir = new File('../node_modules/capacitor-zoom-android/android')
 
