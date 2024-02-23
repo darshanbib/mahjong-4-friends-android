@@ -2,6 +2,7 @@
 	"appId": "com.mahjong4friends.twa",
 	"appName": "Mahjong 4 Friends",
 	"npmClient": "npm",
+	"zoomEnabled": true,
 	"webDir": "capacitorDist",
 	"plugins": {
 		"SplashScreen": {
@@ -16,7 +17,7 @@
 		}
 	},
 	"server": {
-		"androidScheme": "http"
+		"androidScheme": "https"
 	},
 	"android": {
 		"webContentsDebuggingEnabled": true
