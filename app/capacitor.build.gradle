@@ -17,12 +17,12 @@ dependencies {
     implementation project(':capacitor-firebase-remote-config')
     implementation project(':capacitor-filesystem')
     implementation project(':capawesome-capacitor-app-update')
+    implementation project(':revenuecat-purchases-capacitor')
     implementation project(':capacitor-app')
     implementation project(':capacitor-share')
     implementation project(':capacitor-splash-screen')
     implementation project(':capacitor-status-bar')
     implementation "androidx.webkit:webkit:1.4.0"
-    implementation "com.android.billingclient:billing:5.2.1"
 }
 
 

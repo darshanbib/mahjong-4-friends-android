@@ -15,10 +15,6 @@
     <param name="android-package" value="NativeStorage"/>
   </feature>
 
-  <feature name="InAppBillingPlugin">
-    <param name="android-package" value="cc.fovea.PurchasePlugin"/>
-  </feature>
-
   <feature name="IonicDeeplinkPlugin">
     <param name="android-package" value="io.ionic.links.IonicDeeplink"/>
     <param name="onload" value="true"/>
