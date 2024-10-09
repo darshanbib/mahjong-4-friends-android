@@ -30,21 +30,13 @@
             android:launchMode="singleTask"
             android:screenOrientation="sensorLandscape">
 
-
-<!--            These should match-->
-            <tools:validation testUrl='https://mahjong4friends.com/' />
-
-<!--            These should NOT match-->
-            <tools:validation testUrl="https://mahjong4friends.com/pages/faqs/" />
-
-
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
 
 
-            <!--            Deep links-->
+            <!-- Deep links. We will only match / directly since we don't want to capture help pages-->
             <intent-filter android:autoVerify="true">
                 <action android:name="android.intent.action.VIEW" />
 
