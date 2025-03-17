@@ -14,6 +14,9 @@
 				"google.com",
 				"apple.com"
 			]
+		},
+		"EdgeToEdge": {
+			"backgroundColor": "#000000"
 		}
 	},
 	"server": {
